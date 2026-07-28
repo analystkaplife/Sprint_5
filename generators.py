@@ -1,7 +1,7 @@
 import random
 import string
 
-def generate_email(name="PAVEL", surname="IKONOPISTSEV", cohort="51", domain="yandex.ru"):
+def generate_email(name="PAVEL", surname="IKONOPISTSEV", cohort="5111", domain="yandex.ru"):
     """Генерирует email в формате имя_фамилия_номер_когорты_3цифры@домен"""
     digits = ''.join(random.choices(string.digits, k=3))
     return f"{name}_{surname}_{cohort}_{digits}@{domain}"
